@@ -12,7 +12,7 @@ group :development, :test do
   gem "rbs", require: false
   gem "rspec-rails", "~> 8.0"
   gem "simplecov", require: false
-  gem "rubocop", "~> 1.81", require: false
+  gem "rubocop", "~> 1.86", require: false
   gem "rubocop-factory_bot", "~> 2.26", require: false
   gem "rubocop-rspec", "~> 3.6", require: false
   gem "rubocop-rails-omakase", "~> 1.1", require: false
