@@ -35,7 +35,7 @@ Gem::Specification.new do |spec|
   spec.add_dependency "diff-lcs", "~> 1.6"
   spec.add_dependency "importmap-rails", ">= 2.0", "< 3.0"
   spec.add_dependency "rails", ">= 8.1.2", "< 8.2"
-  spec.add_dependency "rouge", "~> 4.5"
+  spec.add_dependency "rouge", ">= 4.5", "< 6.0"
   spec.add_dependency "stimulus-rails", ">= 1.3", "< 2.0"
   spec.add_dependency "turbo-rails", ">= 2.0", "< 3.0"
 end
